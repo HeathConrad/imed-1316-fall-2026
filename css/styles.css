@@ -49,14 +49,14 @@ body {
 .btn-search-imed {
     background-color: var(--primaryColor) !important;
     border-color: var(--primaryColor) !important;
-    color: white !important;
+    color: #00000000 !important;
 }
 
 .btn-search-imed:hover,
 .btn-search-imed:focus {
     background-color: var(--primaryColor) !important;
     border-color: var(--primaryColor) !important;
-    color: white !important;
+    color: #000000 !important;
 }
 
 .carousel-control-prev, .carousel-control-next {
