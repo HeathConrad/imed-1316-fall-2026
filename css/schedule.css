@@ -12,7 +12,7 @@
     width: 100%;
     max-width: 1000px;
     margin: auto;
-    background-color:  #fffffd !important;
+    background-color:  #000000 !important;
     padding: 25px;
     margin-bottom: 0;
 }
@@ -33,7 +33,7 @@
 
 .content-table thead tr th {
     background-color: var(--primaryColor) !important;
-    color: #ffffff;
+    color: #000000;
 }
 
 .content-table th,

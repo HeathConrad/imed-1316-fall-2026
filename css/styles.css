@@ -49,7 +49,7 @@ body {
 .btn-search-imed {
     background-color: var(--primaryColor) !important;
     border-color: var(--primaryColor) !important;
-    color: #00000000 !important;
+    color: #000000 !important;
 }
 
 .btn-search-imed:hover,
