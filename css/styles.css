@@ -56,7 +56,7 @@ body {
 .btn-search-imed:focus {
     background-color: var(--primaryColor) !important;
     border-color: var(--primaryColor) !important;
-    color: #000000 !important;
+    color: #ffffff !important;
 }
 
 .carousel-control-prev, .carousel-control-next {
